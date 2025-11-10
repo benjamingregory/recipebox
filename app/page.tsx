@@ -1,0 +1,1 @@
+export default function Home() {return (<main><h1>RecipeBox</h1><p>Welcome to RecipeBox</p></main>);}
