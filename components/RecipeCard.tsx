@@ -1,0 +1,1 @@
+import {Recipe} from '@/types/recipe';import Link from 'next/link';export default function RecipeCard({recipe}:{recipe:Recipe}){return (<div style={{border:'1px solid #ddd',padding:'1rem',borderRadius:'8px'}}><h3>{recipe.title}</h3><p>{recipe.description}</p><p>Servings:{recipe.servings}</p><Link href={`/recipes/${recipe.id}`}>View Recipe</Link></div>);}

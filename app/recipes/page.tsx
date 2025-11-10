@@ -1,0 +1,1 @@
+import {getRecipes} from '@/lib/recipes';import RecipeCard from '@/components/RecipeCard';export default function RecipesPage(){const recipes=getRecipes();return (<div><h1>Recipes</h1><div style={{display:'grid',gridTemplateColumns:'repeat(auto-fill,minmax(300px,1fr))',gap:'1rem'}}>{recipes.map(recipe=>(<RecipeCard key={recipe.id} recipe={recipe}/>))}</div></div>);}
